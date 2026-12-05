@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The accent colour of every notification. -->
+    <color name="notification_color">#B45309</color>
+</resources>

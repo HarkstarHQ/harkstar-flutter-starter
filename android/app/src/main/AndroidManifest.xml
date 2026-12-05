@@ -25,6 +25,11 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        <!-- How every notification looks on Android, Harkstar's included: Firebase's defaults. -->
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification" />
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/notification_color" />
         <!-- Harkstar, from harkstar.json (see android/app/build.gradle.kts). An empty endpoint means
              Harkstar's cloud. -->
         <meta-data android:name="com.harkstar.sdk.API_KEY" android:value="${harkstarApiKey}" />

@@ -11,7 +11,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
@@ -19,5 +19,8 @@ jobs:
       - run: flutter pub get
       # lib/firebase_options.dart is yours, from `flutterfire configure`: CI uses a stand-in.
       - run: cp tool/firebase_options.ci.dart lib/firebase_options.dart
-      - run: flutter analyze
+      # Infos are reported, not fatal: Flutter 3.47 and later mark package:flutter/material.dart as
+      # deprecated in favour of package:material_ui, which the starter can't use while it supports
+      # Flutter 3.44. Warnings and errors still fail the check.
+      - run: flutter analyze --no-fatal-infos
       - run: flutter test

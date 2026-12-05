@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The small icon of every notification, Harkstar's included: Android draws it as a white
+     silhouette, so an app icon here would be a grey square. Swap the star for your own. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="64" android:viewportHeight="64">
+  <path android:fillColor="#FFFFFFFF" android:strokeColor="#FFFFFFFF" android:strokeWidth="4.65"
+      android:strokeLineJoin="round"
+      android:pathData="M28.7,13.69L36.51,25.7L50.82,24.96L41.8,36.1L46.93,49.48L33.55,44.35L22.41,53.37L23.16,39.05L11.14,31.24L24.98,27.53Z" />
+</vector>
