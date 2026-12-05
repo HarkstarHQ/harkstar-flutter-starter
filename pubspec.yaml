@@ -1,0 +1,23 @@
+name: harkstar_shop
+description: "A small Flutter shop with Harkstar: events, sign-in, push notifications and deeplinks."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
+  flutter:
+    sdk: flutter
+  go_router: ^18.1.5
+  harkstar_flutter: ^0.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

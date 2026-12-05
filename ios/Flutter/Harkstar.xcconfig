@@ -1,0 +1,10 @@
+// Harkstar's settings for iOS, read into Info.plist and the Runner target. These are placeholders:
+// `dart run tool/configure_ios.dart` writes your own, from harkstar.json, into Harkstar.local.xcconfig
+// (ignored by git), which overrides them. Run it again after changing harkstar.json.
+HARKSTAR_BUNDLE_ID = com.example.harkstarshop
+HARKSTAR_TEAM =
+HARKSTAR_API_KEY =
+// `//` would start a comment here: $() keeps the two slashes apart.
+HARKSTAR_ENDPOINT = https:/$()/ingest.harkstar.com
+
+#include? "Harkstar.local.xcconfig"
